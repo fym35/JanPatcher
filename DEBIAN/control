@@ -1,6 +1,6 @@
-Package: jan-amoled
-Version: 1.6
+Package: jan-patcher
+Version: 1.0
 Architecture: all
-Maintainer: cg
+Maintainer: konggdev <contact@konggdev.eu>
 Depends: jan, python3
 Description: Ui patcher for Jan.ai
